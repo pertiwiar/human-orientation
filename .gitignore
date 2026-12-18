@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.csv
+*.json
+*.svo
+*.svo2
+*.mp4
