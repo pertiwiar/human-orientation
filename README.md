@@ -64,6 +64,7 @@ Self-test memeriksa **matematika murni** (quaternion, geometri yaw, penanganan d
 
 ## Catatan
 
+- Skrip ini diuji dengan kamera dipasang di ketinggian sekitar 2,4 m. Pada posisi kamera yang jauh berbeda, hasil bisa bergeser dan kalibrasi FRONT perlu diulang.
 - Sistem tidak menebak: kalau bahu dan pinggul tidak terdeteksi, atau sinyal hidung bertentangan, arah dikembalikan sebagai tidak tersedia.
 - Arah dihitung relatif terhadap kamera, jadi kalibrasi FRONT perlu diulang kalau kamera dipindah.
 
